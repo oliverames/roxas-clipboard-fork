@@ -6,7 +6,7 @@
 
 ---
 
-> **Archived.** I'm not working on this fork anymore.
+> **Archived.** The original has fixed the problem I made this for.
 
 This is my fork of [Roxas](https://github.com/rileytestut/Roxas), Riley Testut's framework of shared code for iOS apps. My [Clipboard](https://github.com/oliverames/clipboard) app is built on it.
 
